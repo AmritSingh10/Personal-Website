@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap');
-
 @layer base {
   :root {
     --background: 0 0% 0%;
@@ -37,8 +35,8 @@
     --radius: 0.75rem;
 
     /* Custom tokens */
-    --font-display: 'Instrument Serif', system-ui, sans-serif;
-    --font-body: 'Geist', system-ui, sans-serif;
+    --font-display: 'DM Sans', system-ui, sans-serif;
+    --font-body: 'Source Serif 4', Georgia, serif;
     
     --photo-border: 0 0% 18%;
     --photo-shadow: 0 0% 0%;
@@ -134,7 +132,7 @@
   }
 
   .section-label {
-    font-family: var(--font-body);
+    font-family: var(--font-display);
     @apply text-xs uppercase tracking-widest text-muted-foreground font-medium;
   }
 

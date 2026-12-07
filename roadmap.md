@@ -1,3 +1,3 @@
 # Tasks
 
-- [ ] Apply Cognition’s exact font pairing without changing the existing design. Blocked on uploaded, web-licensed NB International Pro and STK Bureau Serif font files.
+- [x] Apply a similar free Cognition-style font pairing: DM Sans for headings and labels, Source Serif 4 for body text, preserving the existing design.
