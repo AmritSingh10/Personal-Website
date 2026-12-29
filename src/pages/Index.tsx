@@ -17,7 +17,7 @@ const Index = () => {
               <ul className="text-sm md:text-base space-y-2 text-foreground/80 list-disc list-outside pl-6 leading-relaxed">
               <li>
                 Working on reconfigurable analog computing at{' '}
-                <a href="https://www.itera.co/" target="_blank" rel="noreferrer" className="subtle-link">Itera</a>, exploring neural network compute primitives and physics-informed circuit simulation on liquid-metal hardware.
+                <a href="https://www.itera.co/" target="_blank" rel="noreferrer" className="subtle-link">Itera</a>, exploring neural network compute and physics-informed circuit simulation on liquid-metal hardware.
               </li>
               <li>
                 Building agent infrastructure at{' '}
