@@ -24,7 +24,6 @@ const Index = () => {
                 <a href="https://agentphone.ai/" target="_blank" rel="noreferrer" className="subtle-link">AgentPhone</a>{' '}
                 (YC P26), mostly around telephony APIs, event-driven workflows, and MCP tooling.
               </li>
-              <li>Designing power distribution hardware and embedded monitoring for Illini Electric Motorsports, with Altium, STM32, and CAN.</li>
               <li>
                 Previously worked on ML research at{' '}
                 <a href="https://jlevy44.github.io/EDIT_AI_Virtual_Conference_25/presenter_articles/transformer.html" target="_blank" rel="noreferrer" className="subtle-link">Dartmouth's EDIT Lab</a>, working on transformers, spatial transcriptomics, and model optimization.
